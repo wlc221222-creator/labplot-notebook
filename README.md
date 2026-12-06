@@ -4,6 +4,10 @@
 
 ![格物 LabPlot 的 BERT 消融实验工作台](preview.png)
 
+## 协同码力提交材料
+
+[项目演示视频](./docs/demo.mp4) · [开发文档](./docs/development.md) · [成员排名](./docs/team.md)
+
 ## 直接使用
 
 下载 [LabPlot.html](./LabPlot.html)，用桌面浏览器打开即可。若 GitHub 显示文件内容，点击文件工具栏里的 **Download raw file**。这个文件已包含全部样式、脚本和样例，打开后可断网演示。手机端从左上角打开实验册。
